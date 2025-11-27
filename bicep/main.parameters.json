@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "eastus"
+    },
+    "environment": {
+      "value": "dev"
+    },
+    "adminUsername": {
+      "value": "azureuser"
+    },
+    "adminPassword": {
+      "value": "YourSecurePassword123!"
+    },
+    "allowedIpRanges": {
+      "value": [
+        "10.0.0.0/8",
+        "172.16.0.0/12",
+        "192.168.0.0/16"
+      ]
+    },
+    "tags": {
+      "value": {
+        "Environment": "Development",
+        "Project": "HubSpoke",
+        "Owner": "Infrastructure Team",
+        "CostCenter": "IT-001"
+      }
+    }
+  }
+}
